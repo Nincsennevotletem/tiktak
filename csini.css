@@ -1,0 +1,18 @@
+main {
+    width: 50%;
+    align-items: center;
+    text-align: center;
+    background-color: grey;
+    margin: auto;
+}
+ 
+#tarjatek {
+    display: grid;
+    grid-template-columns: 10vw 10vw 10vw;
+    grid-template-rows: 10vw 10vw 10vw;
+    margin: 10vw;
+}
+ 
+div {
+    background-color: white;
+}
