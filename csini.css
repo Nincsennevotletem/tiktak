@@ -4,6 +4,8 @@ main {
     text-align: center;
     background-color: grey;
     margin: auto;
+    border: 2px solid black;
+    border-radius: 15px;
 }
  
 #tarjatek {
@@ -11,6 +13,7 @@ main {
     grid-template-columns: 10vw 10vw 10vw;
     grid-template-rows: 10vw 10vw 10vw;
     margin: 10vw;
+    box-sizing: border-box;
 }
  
 div {
@@ -35,10 +38,17 @@ h1{
     border-radius: 15px;
 }
 .mezo{
-    font-size: 80px;
+    font-size: 100px;
     display: flex;
-    flex-wrap: nowrap;
+    justify-content: center;
     align-items: center;
-    align-content: center;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h1{
+    font-size: 120px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 15px;
+    background-color: white;
+    margin: 3px;
+    padding: 2px;
 }
